@@ -1,0 +1,42 @@
+{
+  "info": {
+    "name": "Task 5",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "GET https://vk.com",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://vk.com",
+          "protocol": "https",
+          "host": [
+            "vk",
+            "com"
+          ]
+        }
+      }
+    },
+    {
+      "name": "GET https://json.geoiplookup.io/",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://json.geoiplookup.io/",
+          "protocol": "https",
+          "host": [
+            "json",
+            "geoiplookup",
+            "io"
+          ],
+          "path": [
+            ""
+          ]
+        }
+      }
+    }
+  ]
+}

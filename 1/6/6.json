@@ -1,0 +1,48 @@
+{
+  "info": {
+    "name": "Task 6",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "POST register",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "x-api-key",
+            "value": "pub_be47ae67e9040f14e438e8cfb91a020e98362deb5c6f819f5341f2f9f0f4ecc4",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            {
+              "key": "email",
+              "value": "eve.holt@reqres.in",
+              "type": "text"
+            },
+            {
+              "key": "password",
+              "value": "pistol",
+              "type": "text"
+            }
+          ]
+        },
+        "url": {
+          "raw": "https://reqres.in/api/register",
+          "protocol": "https",
+          "host": [
+            "reqres",
+            "in"
+          ],
+          "path": [
+            "api",
+            "register"
+          ]
+        }
+      }
+    }
+  ]
+}
